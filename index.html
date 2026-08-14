@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GET YOUR GEMS HERE</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Metal+Mania&family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#080808;
+    color:#c0c0c0;
+    font-family:Arial,sans-serif;
+}
+
+header{
+    text-align:center;
+    padding:40px 20px;
+    background:linear-gradient(to bottom,#1a0000,#080808);
+    border-bottom:3px solid #990000;
+}
+
+h1{
+    font-family:'Metal Mania',cursive;
+    font-size:4rem;
+    color:#d9d9d9;
+    text-shadow:
+    0 0 5px #fff,
+    0 0 10px #999,
+    0 0 20px #990000;
+    letter-spacing:3px;
+}
+
+.intro{
+    font-family:'Cinzel',serif;
+    font-size:1.1rem;
+    margin-top:15px;
+    color:#e0e0e0;
+}
+
+nav{
+    background:#111;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:20px;
+    padding:15px;
+    border-bottom:2px solid #990000;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ff3333;
+}
+
+select{
+    background:#1a1a1a;
+    color:white;
+    border:1px solid #990000;
+    padding:5px;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h2{
+    color:white;
+    font-size:2rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:800px;
+    margin:auto;
+    line-height:1.7;
+}
+
+.section-title{
+    text-align:center;
+    color:#ff3333;
+    margin:40px 0 20px;
+    font-size:2rem;
+}
+
+.album-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:20px;
+    max-width:1200px;
+    margin:auto;
+}
+
+.album-card{
+    background:#111;
+    border:1px solid #990000;
+    border-radius:10px;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.album-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 15px #990000;
+}
+
+.album-card img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+}
+
+.album-info{
+    padding:15px;
+}
+
+.album-info h3{
+    color:white;
+    margin-bottom:10px;
+}
+
+.genre{
+    color:#ff4444;
+    margin-bottom:10px;
+}
+
+.download-btn{
+    display:inline-block;
+    background:#990000;
+    color:white;
+    text-decoration:none;
+    padding:10px 15px;
+    border-radius:5px;
+    transition:.3s;
+}
+
+.download-btn:hover{
+    background:#cc0000;
+}
+
+.about{
+    max-width:900px;
+    margin:50px auto;
+    padding:20px;
+    text-align:center;
+}
+
+footer{
+    margin-top:50px;
+    background:#111;
+    border-top:2px solid #990000;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+    h1{
+        font-size:2.5rem;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1 id="siteTitle">GET YOUR GEMS HERE</h1>
+    <p class="intro" id="introText">
+        Created by Kyaw Zayar Hein to serve the community.
+    </p>
+</header>
+
+<nav>
+    <a href="#home" id="homeBtn">Home</a>
+    <a href="#albums" id="albumsBtn">Albums</a>
+    <a href="#about" id="aboutBtn">About</a>
+
+    <select id="languageSwitcher">
+        <option value="en">English</option>
+        <option value="mm">Burmese</option>
+    </select>
+</nav>
+
+<section class="hero" id="home">
+    <h2 id="welcomeTitle">Welcome Metalheads</h2>
+    <p id="welcomeText">
+        Discover metal albums, hidden gems, underground classics and legendary releases.
+        This website is maintained by a single uploader dedicated to serving the metal community.
+    </p>
+</section>
+
+<h2 class="section-title" id="albums">Latest Albums</h2>
+
+<div class="album-grid">
+
+    <div class="album-card">
+        <img src="https://via.placeholder.com/500x500?text=Album+Cover" alt="">
+        <div class="album-info">
+            <h3>Band Name</h3>
+            <p>Album Title</p>
+            <p class="genre">Black Metal • 2026</p>
+            <a href="#" class="download-btn">Download</a>
+        </div>
+    </div>
+
+    <div class="album-card">
+        <img src="https://via.placeholder.com/500x500?text=Album+Cover" alt="">
+        <div class="album-info">
+            <h3>Band Name</h3>
+            <p>Album Title</p>
+            <p class="genre">Death Metal • 2026</p>
+            <a href="#" class="download-btn">Download</a>
+        </div>
+    </div>
+
+    <div class="album-card">
+        <img src="https://via.placeholder.com/500x500?text=Album+Cover" alt="">
+        <div class="album-info">
+            <h3>Band Name</h3>
+            <p>Album Title</p>
+            <p class="genre">Thrash Metal • 2026</p>
+            <a href="#" class="download-btn">Download</a>
+        </div>
+    </div>
+
+</div>
+
+<section class="about" id="about">
+    <h2>About</h2>
+    <br>
+    <p id="aboutText">
+        GET YOUR GEMS HERE is a metal-focused website created by Kyaw Zayar Hein.
+        The goal is to help metal fans discover great albums and support the community.
+    </p>
+</section>
+
+<footer>
+    <p>GET YOUR GEMS HERE © 2026</p>
+    <p>Created by Kyaw Zayar Hein</p>
+</footer>
+
+<script>
+const lang = document.getElementById("languageSwitcher");
+
+lang.addEventListener("change", function(){
+
+if(this.value === "mm"){
+
+document.getElementById("homeBtn").innerText="ပင်မ";
+document.getElementById("albumsBtn").innerText="အယ်လ်ဘမ်များ";
+document.getElementById("aboutBtn").innerText="အကြောင်း";
+
+document.getElementById("introText").innerText=
+"Kyaw Zayar Hein မှ Metal Community အတွက် ဖန်တီးထားပါသည်။";
+
+document.getElementById("welcomeTitle").innerText=
+"Metal Fans များကို ကြိုဆိုပါသည်";
+
+document.getElementById("welcomeText").innerText=
+"Metal Album များ၊ Underground Gems များနှင့် Legendary Releases များကို ရှာဖွေခံစားနိုင်ပါသည်။";
+
+document.getElementById("aboutText").innerText=
+"GET YOUR GEMS HERE သည် Metal ပရိသတ်များအတွက် Kyaw Zayar Hein မှ ဖန်တီးထားသော Website ဖြစ်ပါသည်။";
+
+}else{
+
+document.getElementById("homeBtn").innerText="Home";
+document.getElementById("albumsBtn").innerText="Albums";
+document.getElementById("aboutBtn").innerText="About";
+
+document.getElementById("introText").innerText=
+"Created by Kyaw Zayar Hein to serve the community.";
+
+document.getElementById("welcomeTitle").innerText=
+"Welcome Metalheads";
+
+document.getElementById("welcomeText").innerText=
+"Discover metal albums, hidden gems, underground classics and legendary releases. This website is maintained by a single uploader dedicated to serving the metal community.";
+
+document.getElementById("aboutText").innerText=
+"GET YOUR GEMS HERE is a metal-focused website created by Kyaw Zayar Hein. The goal is to help metal fans discover great albums and support the community.";
+}
+
+});
+</script>
+
+</body>
+</html>
