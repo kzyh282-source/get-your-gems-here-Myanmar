@@ -1,303 +1,1106 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>GET YOUR GEMS HERE</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Metal+Mania&family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
+<meta name="description"
+content="GET YOUR GEMS HERE - Discover extreme metal, black metal, death metal, slam and underground releases.">
 
 <style>
+
+/* =========================
+   RESET
+========================= */
+
 *{
     margin:0;
     padding:0;
     box-sizing:border-box;
 }
 
-body{
-    background:#080808;
-    color:#c0c0c0;
-    font-family:Arial,sans-serif;
+html{
+    scroll-behavior:smooth;
 }
+
+body{
+    background:#050505;
+    color:#eee;
+    font-family:Arial,Helvetica,sans-serif;
+    line-height:1.6;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+
+/* =========================
+   HEADER
+========================= */
 
 header{
-    text-align:center;
-    padding:40px 20px;
-    background:linear-gradient(to bottom,#1a0000,#080808);
-    border-bottom:3px solid #990000;
-}
+    min-height:360px;
 
-h1{
-    font-family:'Metal Mania',cursive;
-    font-size:4rem;
-    color:#d9d9d9;
-    text-shadow:
-    0 0 5px #fff,
-    0 0 10px #999,
-    0 0 20px #990000;
-    letter-spacing:3px;
-}
-
-.intro{
-    font-family:'Cinzel',serif;
-    font-size:1.1rem;
-    margin-top:15px;
-    color:#e0e0e0;
-}
-
-nav{
-    background:#111;
     display:flex;
+    flex-direction:column;
     justify-content:center;
     align-items:center;
-    flex-wrap:wrap;
-    gap:20px;
-    padding:15px;
+
+    text-align:center;
+
+    padding:50px 20px;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #3b0000 0%,
+            #160000 35%,
+            #050505 75%
+        );
+
     border-bottom:2px solid #990000;
 }
 
+header h1{
+    font-family:Impact,Haettenschweiler,"Arial Narrow Bold",sans-serif;
+
+    font-size:clamp(45px,10vw,100px);
+
+    letter-spacing:5px;
+
+    color:#d00000;
+
+    text-shadow:
+        0 0 10px red,
+        0 0 25px #700000,
+        5px 5px 0 black;
+}
+
+header p{
+    margin-top:18px;
+
+    max-width:750px;
+
+    color:#aaa;
+
+    font-size:17px;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+nav{
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    padding:10px;
+
+    background:rgba(0,0,0,.97);
+
+    border-bottom:1px solid #550000;
+}
+
 nav a{
-    color:#fff;
-    text-decoration:none;
+    padding:10px 18px;
+
+    color:#bbb;
+
     font-weight:bold;
-    transition:.3s;
+
+    transition:.2s;
 }
 
 nav a:hover{
-    color:#ff3333;
+    color:red;
+
+    text-shadow:0 0 10px red;
 }
 
-select{
-    background:#1a1a1a;
-    color:white;
-    border:1px solid #990000;
-    padding:5px;
-}
 
-.hero{
-    text-align:center;
-    padding:60px 20px;
-}
+/* =========================
+   MAIN
+========================= */
 
-.hero h2{
-    color:white;
-    font-size:2rem;
-    margin-bottom:20px;
-}
+main{
+    width:92%;
+    max-width:1200px;
 
-.hero p{
-    max-width:800px;
     margin:auto;
-    line-height:1.7;
+}
+
+section{
+    padding:70px 0;
 }
 
 .section-title{
-    text-align:center;
-    color:#ff3333;
-    margin:40px 0 20px;
-    font-size:2rem;
+    font-family:Impact,Haettenschweiler,sans-serif;
+
+    font-size:40px;
+
+    letter-spacing:3px;
+
+    color:#d00000;
+
+    margin-bottom:8px;
 }
 
-.album-grid{
+.section-subtitle{
+    color:#777;
+
+    margin-bottom:35px;
+}
+
+
+/* =========================
+   FEATURED ALBUM
+========================= */
+
+.featured{
+    background:
+        linear-gradient(
+            135deg,
+            #1b0000,
+            #090909 55%,
+            #120000
+        );
+
+    border:1px solid #550000;
+
+    border-left:5px solid #d00000;
+
+    padding:30px;
+
+    box-shadow:
+        0 0 35px rgba(150,0,0,.15);
+}
+
+.featured-grid{
     display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-    gap:20px;
-    padding:20px;
-    max-width:1200px;
-    margin:auto;
+
+    grid-template-columns:350px 1fr;
+
+    gap:40px;
+
+    align-items:center;
 }
 
-.album-card{
-    background:#111;
-    border:1px solid #990000;
-    border-radius:10px;
-    overflow:hidden;
-    transition:.3s;
-}
-
-.album-card:hover{
-    transform:translateY(-5px);
-    box-shadow:0 0 15px #990000;
-}
-
-.album-card img{
+.featured-cover{
     width:100%;
-    height:300px;
-    object-fit:cover;
+
+    aspect-ratio:1/1;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:30px;
+
+    background:
+        radial-gradient(
+            circle,
+            #720000,
+            #230000 45%,
+            #030303 80%
+        );
+
+    border:2px solid #850000;
+
+    box-shadow:
+        0 0 30px rgba(255,0,0,.18);
 }
 
-.album-info{
-    padding:15px;
+.featured-cover h3{
+    font-family:Georgia,serif;
+
+    font-size:32px;
+
+    color:#eee;
+
+    text-shadow:3px 3px 7px #000;
 }
 
-.album-info h3{
-    color:white;
-    margin-bottom:10px;
+.featured-info h2{
+    font-family:Georgia,serif;
+
+    font-size:42px;
+
+    margin:5px 0 10px;
+}
+
+.artist{
+    color:#e00000;
+
+    font-size:20px;
+
+    font-weight:bold;
 }
 
 .genre{
-    color:#ff4444;
-    margin-bottom:10px;
-}
-
-.download-btn{
     display:inline-block;
-    background:#990000;
-    color:white;
-    text-decoration:none;
-    padding:10px 15px;
-    border-radius:5px;
-    transition:.3s;
+
+    padding:5px 12px;
+
+    margin:10px 0;
+
+    background:#430000;
+
+    border:1px solid #900000;
+
+    font-size:12px;
+
+    text-transform:uppercase;
+
+    letter-spacing:1px;
 }
 
-.download-btn:hover{
-    background:#cc0000;
+.date{
+    color:#888;
+
+    margin-bottom:15px;
 }
+
+.description{
+    color:#aaa;
+
+    margin-bottom:25px;
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+.button{
+    display:inline-block;
+
+    padding:11px 20px;
+
+    background:#8d0000;
+
+    border:1px solid red;
+
+    color:white;
+
+    font-weight:bold;
+
+    text-transform:uppercase;
+
+    letter-spacing:1px;
+
+    transition:.2s;
+}
+
+.button:hover{
+    background:#d00000;
+
+    box-shadow:
+        0 0 18px rgba(255,0,0,.5);
+
+    transform:translateY(-2px);
+}
+
+
+/* =========================
+   ALBUM GRID
+========================= */
+
+.album-grid{
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+}
+
+.album-card{
+    background:#0d0d0d;
+
+    border:1px solid #333;
+
+    overflow:hidden;
+
+    transition:.25s;
+}
+
+.album-card:hover{
+    transform:translateY(-6px);
+
+    border-color:#a00000;
+
+    box-shadow:
+        0 10px 35px rgba(150,0,0,.25);
+}
+
+.album-cover{
+    width:100%;
+
+    aspect-ratio:1/1;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:30px;
+}
+
+.album-cover h3{
+    font-family:Georgia,serif;
+
+    font-size:28px;
+
+    color:#eee;
+
+    text-shadow:3px 3px 6px #000;
+}
+
+
+/* ALBUM COVER STYLES */
+
+.cover-one{
+    background:
+        radial-gradient(
+            circle at center,
+            #760000,
+            #270000 40%,
+            #030303 82%
+        );
+}
+
+.cover-two{
+    background:
+        linear-gradient(
+            145deg,
+            #050505,
+            #1b1b1b,
+            #600000,
+            #050505
+        );
+}
+
+.cover-three{
+    background:
+        radial-gradient(
+            circle,
+            #666,
+            #181818 45%,
+            #020202 80%
+        );
+}
+
+
+/* =========================
+   ALBUM INFO
+========================= */
+
+.album-info{
+    padding:22px;
+}
+
+.album-info h2{
+    font-family:Georgia,serif;
+
+    font-size:25px;
+
+    margin:4px 0;
+}
+
+.album-info .artist{
+    font-size:16px;
+}
+
+.album-info p{
+    color:#999;
+
+    margin:12px 0 20px;
+}
+
+
+/* =========================
+   GENRES
+========================= */
+
+.categories{
+    display:grid;
+
+    grid-template-columns:
+        repeat(auto-fit,minmax(180px,1fr));
+
+    gap:15px;
+}
+
+.category{
+    padding:25px 15px;
+
+    text-align:center;
+
+    background:#101010;
+
+    border:1px solid #333;
+
+    color:#eee;
+
+    font-weight:bold;
+
+    text-transform:uppercase;
+
+    transition:.2s;
+}
+
+.category:hover{
+    background:#280000;
+
+    border-color:#c00000;
+
+    color:red;
+
+    box-shadow:
+        0 0 15px rgba(255,0,0,.15);
+}
+
+
+/* =========================
+   ABOUT
+========================= */
 
 .about{
-    max-width:900px;
-    margin:50px auto;
-    padding:20px;
-    text-align:center;
+    max-width:850px;
 }
+
+.about p{
+    color:#aaa;
+
+    margin-bottom:15px;
+}
+
+.about strong{
+    color:#d00000;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
 
 footer{
-    margin-top:50px;
-    background:#111;
-    border-top:2px solid #990000;
+    padding:50px 20px;
+
     text-align:center;
-    padding:20px;
+
+    background:#030303;
+
+    border-top:1px solid #550000;
+
+    color:#666;
 }
 
-@media(max-width:768px){
-    h1{
-        font-size:2.5rem;
-    }
+footer strong{
+    color:#c00000;
 }
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:700px){
+
+    header{
+        min-height:280px;
+
+        padding:40px 15px;
+    }
+
+    header h1{
+        font-size:48px;
+
+        letter-spacing:2px;
+    }
+
+    header p{
+        font-size:14px;
+    }
+
+    nav a{
+        padding:8px 10px;
+
+        font-size:13px;
+    }
+
+    section{
+        padding:50px 0;
+    }
+
+    .section-title{
+        font-size:30px;
+    }
+
+    .featured{
+        padding:20px;
+    }
+
+    .featured-grid{
+        grid-template-columns:1fr;
+
+        gap:25px;
+    }
+
+    .featured-cover{
+        max-width:330px;
+
+        margin:auto;
+    }
+
+    .featured-info h2{
+        font-size:30px;
+    }
+
+}
+
+@media(max-width:400px){
+
+    header h1{
+        font-size:40px;
+    }
+
+    .album-grid{
+        grid-template-columns:1fr;
+    }
+
+}
+
 </style>
+
 </head>
+
+
 <body>
 
-<header>
-    <h1 id="siteTitle">GET YOUR GEMS HERE</h1>
-    <p class="intro" id="introText">
-        Created by Kyaw Zayar Hein to serve the community.
+
+<!-- =================================================
+     HEADER
+================================================= -->
+
+<header id="home">
+
+    <h1>
+        GET YOUR GEMS HERE
+    </h1>
+
+    <p>
+        Extreme music. Underground releases.
+        Black metal. Death metal. Slam.
+        Everything fucking heavy.
     </p>
+
 </header>
 
-<nav>
-    <a href="#home" id="homeBtn">Home</a>
-    <a href="#albums" id="albumsBtn">Albums</a>
-    <a href="#about" id="aboutBtn">About</a>
 
-    <select id="languageSwitcher">
-        <option value="en">English</option>
-        <option value="mm">Burmese</option>
-    </select>
+<!-- =================================================
+     NAVIGATION
+================================================= -->
+
+<nav>
+
+    <a href="#home">
+        HOME
+    </a>
+
+    <a href="#latest">
+        LATEST
+    </a>
+
+    <a href="#albums">
+        ALBUMS
+    </a>
+
+    <a href="#genres">
+        GENRES
+    </a>
+
+    <a href="#about">
+        ABOUT
+    </a>
+
 </nav>
 
-<section class="hero" id="home">
-    <h2 id="welcomeTitle">Welcome Metalheads</h2>
-    <p id="welcomeText">
-        Discover metal albums, hidden gems, underground classics and legendary releases.
-        This website is maintained by a single uploader dedicated to serving the metal community.
+
+<main>
+
+
+<!-- =================================================
+     LATEST RELEASE
+================================================= -->
+
+<section id="latest">
+
+    <h2 class="section-title">
+        LATEST RELEASE
+    </h2>
+
+    <p class="section-subtitle">
+        Fresh extreme metal from the underground.
     </p>
+
+
+    <div class="featured">
+
+        <div class="featured-grid">
+
+
+            <div class="featured-cover">
+
+                <h3>
+
+                    AUTOPSY<br><br>
+
+                    MENTAL<br>
+                    FUNERAL
+
+                </h3>
+
+            </div>
+
+
+            <div class="featured-info">
+
+                <div class="artist">
+                    AUTOPSY
+                </div>
+
+                <h2>
+                    Mental Funeral
+                </h2>
+
+                <span class="genre">
+                    DEATH METAL
+                </span>
+
+                <div class="date">
+                    Released: August 14, 2026
+                </div>
+
+                <p class="description">
+
+                    A landmark death-metal release
+                    returning in a 35th-anniversary
+                    edition.
+
+                </p>
+
+                <a
+                    class="button"
+                    href="https://www.metal-archives.com/"
+                    target="_blank">
+
+                    ALBUM INFO
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
 </section>
 
-<h2 class="section-title" id="albums">Latest Albums</h2>
 
-<div class="album-grid">
 
-    <div class="album-card">
-        <img src="https://via.placeholder.com/500x500?text=Album+Cover" alt="">
-        <div class="album-info">
-            <h3>Band Name</h3>
-            <p>Album Title</p>
-            <p class="genre">Black Metal • 2026</p>
-            <a href="#" class="download-btn">Download</a>
-        </div>
-    </div>
+<!-- =================================================
+     THREE LATEST ALBUMS
+================================================= -->
 
-    <div class="album-card">
-        <img src="https://via.placeholder.com/500x500?text=Album+Cover" alt="">
-        <div class="album-info">
-            <h3>Band Name</h3>
-            <p>Album Title</p>
-            <p class="genre">Death Metal • 2026</p>
-            <a href="#" class="download-btn">Download</a>
-        </div>
-    </div>
+<section id="albums">
 
-    <div class="album-card">
-        <img src="https://via.placeholder.com/500x500?text=Album+Cover" alt="">
-        <div class="album-info">
-            <h3>Band Name</h3>
-            <p>Album Title</p>
-            <p class="genre">Thrash Metal • 2026</p>
-            <a href="#" class="download-btn">Download</a>
-        </div>
-    </div>
+    <h2 class="section-title">
+        LATEST EXTREME METAL
+    </h2>
 
-</div>
-
-<section class="about" id="about">
-    <h2>About</h2>
-    <br>
-    <p id="aboutText">
-        GET YOUR GEMS HERE is a metal-focused website created by Kyaw Zayar Hein.
-        The goal is to help metal fans discover great albums and support the community.
+    <p class="section-subtitle">
+        Three recent releases worth checking out.
     </p>
+
+
+    <div class="album-grid">
+
+
+        <!-- ===============================
+             ALBUM 1
+        ================================ -->
+
+        <article class="album-card">
+
+            <div class="album-cover cover-one">
+
+                <h3>
+
+                    AUTOPSY<br><br>
+
+                    MENTAL<br>
+                    FUNERAL
+
+                </h3>
+
+            </div>
+
+
+            <div class="album-info">
+
+                <div class="artist">
+                    AUTOPSY
+                </div>
+
+                <h2>
+                    Mental Funeral
+                </h2>
+
+                <p>
+
+                    Death Metal<br>
+
+                    Released:
+                    August 14, 2026
+
+                </p>
+
+                <a
+                    class="button"
+                    href="https://www.metal-archives.com/"
+                    target="_blank">
+
+                    ALBUM INFO
+
+                </a>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- ===============================
+             ALBUM 2
+        ================================ -->
+
+        <article class="album-card">
+
+            <div class="album-cover cover-two">
+
+                <h3>
+
+                    THORNS<br>
+                    OF RUINS<br><br>
+
+                    STELLAR<br>
+                    REVERENCE
+
+                </h3>
+
+            </div>
+
+
+            <div class="album-info">
+
+                <div class="artist">
+                    THORNS OF RUINS
+                </div>
+
+                <h2>
+                    Stellar Reverence
+                </h2>
+
+                <p>
+
+                    Black / Doom / Death Metal<br>
+
+                    Released:
+                    August 13, 2026
+
+                </p>
+
+                <a
+                    class="button"
+                    href="https://satanath.bandcamp.com/"
+                    target="_blank">
+
+                    LISTEN
+
+                </a>
+
+            </div>
+
+        </article>
+
+
+
+        <!-- ===============================
+             ALBUM 3
+        ================================ -->
+
+        <article class="album-card">
+
+            <div class="album-cover cover-three">
+
+                <h3>
+
+                    HULDER<br><br>
+
+                    VERBOLGEN
+
+                </h3>
+
+            </div>
+
+
+            <div class="album-info">
+
+                <div class="artist">
+                    HULDER
+                </div>
+
+                <h2>
+                    Verbolgen
+                </h2>
+
+                <p>
+
+                    Black Metal<br>
+
+                    Released:
+                    August 7, 2026
+
+                </p>
+
+                <a
+                    class="button"
+                    href="https://hulder.bandcamp.com/"
+                    target="_blank">
+
+                    LISTEN
+
+                </a>
+
+            </div>
+
+        </article>
+
+
+    </div>
+
 </section>
+
+
+
+<!-- =================================================
+     GENRES
+================================================= -->
+
+<section id="genres">
+
+    <h2 class="section-title">
+        EXPLORE THE UNDERGROUND
+    </h2>
+
+    <p class="section-subtitle">
+        Pick your poison.
+    </p>
+
+
+    <div class="categories">
+
+
+        <a
+        class="category"
+        href="#">
+            BLACK METAL
+        </a>
+
+
+        <a
+        class="category"
+        href="#">
+            DEATH METAL
+        </a>
+
+
+        <a
+        class="category"
+        href="#">
+            SLAM
+        </a>
+
+
+        <a
+        class="category"
+        href="#">
+            BRUTAL DEATH
+        </a>
+
+
+        <a
+        class="category"
+        href="#">
+            DOOM METAL
+        </a>
+
+
+        <a
+        class="category"
+        href="#">
+            GRINDCORE
+        </a>
+
+
+        <a
+        class="category"
+        href="#">
+            DEATHCORE
+        </a>
+
+
+        <a
+        class="category"
+        href="#">
+            BLACKENED DEATH
+        </a>
+
+
+        <a
+        class="category"
+        href="#">
+            WAR METAL
+        </a>
+
+
+        <a
+        class="category"
+        href="#">
+            UNDERGROUND
+        </a>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================================
+     ABOUT
+================================================= -->
+
+<section id="about">
+
+    <h2 class="section-title">
+        ABOUT
+    </h2>
+
+
+    <div class="about">
+
+        <p>
+
+            <strong>
+                GET YOUR GEMS HERE
+            </strong>
+
+            was created by
+            Kyaw Zayar Hein
+            to serve the metal community.
+
+        </p>
+
+
+        <p>
+
+            The goal is simple:
+
+            discover extreme music,
+            underground bands,
+            new releases,
+            hidden gems,
+            demos and albums
+            worth hearing.
+
+        </p>
+
+
+        <p>
+
+            Black metal.
+            Death metal.
+            Slam.
+            Doom.
+            Grindcore.
+            Deathcore.
+            War metal.
+
+            If it's heavy,
+            it belongs here.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+</main>
+
+
+
+<!-- =================================================
+     FOOTER
+================================================= -->
 
 <footer>
-    <p>GET YOUR GEMS HERE © 2026</p>
-    <p>Created by Kyaw Zayar Hein</p>
+
+    <p>
+
+        <strong>
+            GET YOUR GEMS HERE
+        </strong>
+
+    </p>
+
+    <p>
+        Created by Kyaw Zayar Hein.
+    </p>
+
+    <p>
+        © 2026 — SUPPORT UNDERGROUND METAL.
+    </p>
+
 </footer>
 
-<script>
-const lang = document.getElementById("languageSwitcher");
-
-lang.addEventListener("change", function(){
-
-if(this.value === "mm"){
-
-document.getElementById("homeBtn").innerText="ပင်မ";
-document.getElementById("albumsBtn").innerText="အယ်လ်ဘမ်များ";
-document.getElementById("aboutBtn").innerText="အကြောင်း";
-
-document.getElementById("introText").innerText=
-"Kyaw Zayar Hein မှ Metal Community အတွက် ဖန်တီးထားပါသည်။";
-
-document.getElementById("welcomeTitle").innerText=
-"Metal Fans များကို ကြိုဆိုပါသည်";
-
-document.getElementById("welcomeText").innerText=
-"Metal Album များ၊ Underground Gems များနှင့် Legendary Releases များကို ရှာဖွေခံစားနိုင်ပါသည်။";
-
-document.getElementById("aboutText").innerText=
-"GET YOUR GEMS HERE သည် Metal ပရိသတ်များအတွက် Kyaw Zayar Hein မှ ဖန်တီးထားသော Website ဖြစ်ပါသည်။";
-
-}else{
-
-document.getElementById("homeBtn").innerText="Home";
-document.getElementById("albumsBtn").innerText="Albums";
-document.getElementById("aboutBtn").innerText="About";
-
-document.getElementById("introText").innerText=
-"Created by Kyaw Zayar Hein to serve the community.";
-
-document.getElementById("welcomeTitle").innerText=
-"Welcome Metalheads";
-
-document.getElementById("welcomeText").innerText=
-"Discover metal albums, hidden gems, underground classics and legendary releases. This website is maintained by a single uploader dedicated to serving the metal community.";
-
-document.getElementById("aboutText").innerText=
-"GET YOUR GEMS HERE is a metal-focused website created by Kyaw Zayar Hein. The goal is to help metal fans discover great albums and support the community.";
-}
-
-});
-</script>
 
 </body>
+
 </html>
+```
